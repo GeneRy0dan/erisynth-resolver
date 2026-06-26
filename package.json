@@ -1,0 +1,13 @@
+{
+  "name": "erisynth-reaolver",
+  "private": true,
+  "version": "3.5.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node --check server.mjs"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
